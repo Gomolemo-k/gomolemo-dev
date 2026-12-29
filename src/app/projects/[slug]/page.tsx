@@ -165,6 +165,40 @@ export default async function ProjectPage({
           </div>
         </div>
 
+        {project.links && (
+          <section className="mb-16">
+            <h2 className="mb-6 text-2xl font-semibold tracking-tight">
+              Registries
+            </h2>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {project.links.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-3 rounded-xl border border-border bg-card px-5 py-4 text-sm font-medium text-foreground transition-colors hover:border-accent/50 hover:text-accent"
+                >
+                  <span>{link.label}</span>
+                  <svg
+                    className="size-4 shrink-0"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                    />
+                  </svg>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
         {project.video && (
           <section className="mb-16">
             <h2 className="mb-6 text-2xl font-semibold tracking-tight">

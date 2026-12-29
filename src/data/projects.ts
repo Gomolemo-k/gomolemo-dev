@@ -8,6 +8,7 @@ export interface Project {
   href: string;
   linkLabel?: string;
   secondaryLink?: { label: string; href: string };
+  links?: { label: string; href: string }[];
   image?: string;
   logo?: string;
   screenshots?: string[];
@@ -184,15 +185,14 @@ export const projects: Project[] = [
   },
   {
     slug: "axons-protocol",
-    title: "AXONS Protocol",
-    subtitle: "Secure IoT Standard, Consortium Platform & AI Tooling",
+    title: "AXONS Protocol Website",
+    subtitle: "Secure IoT Standard, Consortium Platform & RAG Assistant",
     description:
-      "Open, security-first protocol standard for real time IoT communication built on TLS 1.3, mTLS, and Ed25519, with a consortium platform hosting the live specification, an n8n-powered RAG protocol assistant, compliance tooling, and a published AI agent skill registry.",
+      "Open, security-first protocol standard for real time IoT communication unifying peer-to-peer, client-to-server, and server-to-server topologies on TLS 1.3, mTLS, and Ed25519 cryptography. The consortium platform hosts the live specification, an n8n-powered RAG protocol assistant, and compliance tooling.",
     longDescription: [
       "AXONS (Advanced eXchange Open Nodes Security) is an open, security-first protocol standard for real time IoT communication. Built on TLS 1.3, mutual TLS, WebSocket, JSON-RPC 2.0, and Ed25519 signatures, it unifies peer-to-peer, client-to-server, and server-to-server topologies into a single battle tested standard — from edge devices to global cloud federations.",
       "The website is the official consortium platform hosting the full protocol specification as a documentation site built with Fumadocs MDX, supporting versioning, full text search, and multi section navigation. Consortium membership provides voting rights in technical decisions, early access to draft specifications, working group participation, and proposal submission with bidirectional GitHub synchronisation.",
       "The AI Protocol Assistant is a RAG powered Q&A chatbot that answers exclusively about the AXONS protocol using Orama vector embeddings for semantic document search, n8n workflow orchestration, and Google Gemini 2.0 Flash for context aware, citation-backed responses. The platform also includes a general AI chat with multi model support (GPT-4o, DeepSeek R1, Perplexity), an AI image generation playground, and a compliance testing suite with a full certification engine.",
-      "A companion AI Agent Skill Registry published on the verified skills.sh ecosystem encodes core protocol standards — TLS 1.3, WebSockets, Ed25519, PKI, OAuth 2.0, and JSON-RPC — into machine executable skill definitions for AI coding agents. Eight role based agents generate protocol compliant TLS configurations, WebSocket implementations, audit logging systems, and certification test suites, installable via npx skills add Germangalia/axons-agents-skills.",
       "Additional capabilities include an MCP (Model Context Protocol) server exposing protocol resources and tools, a blog and newsletter system using NocoDB CMS with React Email and Resend automations, a user dashboard with account management and support tickets, and a complete admin panel. The entire platform is internationalised across 8 languages (EN, ZH, AR, ES, FR, KO, JA, DE) using next-intl.",
     ],
     tags: [
@@ -211,10 +211,6 @@ export const projects: Project[] = [
       "Docker / Dokploy",
     ],
     href: "https://axonsprotocol.com",
-    secondaryLink: {
-      label: "AI Skill Registry",
-      href: "https://www.skills.sh/germangalia/axons-agents-skills",
-    },
     image: "/project/axons/axons-homepage.png",
     logo: "/logos/axons/axons-green.logo.png",
     video: "/project/aichatbot/AIchatbot.mp4",
@@ -223,11 +219,6 @@ export const projects: Project[] = [
         label: "AI Protocol Assistant",
         detail:
           "RAG powered chatbot restricted to the AXONS specification, using Orama vector embeddings, n8n workflow orchestration, and Google Gemini 2.0 Flash for citation-backed answers with streaming responses.",
-      },
-      {
-        label: "AI Agent Skill Registry",
-        detail:
-          "Machine executable protocol skill definitions published on skills.sh, with 8 role based AI agents generating protocol compliant configurations, implementations, and test suites via npx.",
       },
       {
         label: "Compliance Certification",
@@ -291,10 +282,6 @@ export const projects: Project[] = [
         items: ["Orama (Vector Embeddings)", "Semantic Search", "n8n"],
       },
       {
-        category: "AI Agent Skills",
-        items: ["Fumadocs MDX", "skills.sh", "Multi Agent Architecture"],
-      },
-      {
         category: "CMS",
         items: ["NocoDB", "Fumadocs MDX"],
       },
@@ -312,7 +299,103 @@ export const projects: Project[] = [
       },
     ],
     roleSummary: "Sole full stack developer & architect",
-    role: "Sole full stack developer and architect — owned every layer independently, from backend services and the protocol specification to the RAG chatbot, compliance engine, MCP server, AI agent skill registry, and deployment, including 170+ reusable components.",
+    role: "Sole full stack developer and architect — built the consortium platform around the protocol specification, from the RAG assistant and compliance engine to the MCP server, and owned infrastructure and the full development lifecycle.",
+  },
+  {
+    slug: "ai-agent-skill-registries",
+    title: "AI Agent Skill Registries",
+    subtitle: "Machine-Executable Protocol Skills for AI Coding Agents",
+    description:
+      "Four skills.sh registries encoding AXONS and OCVA (OCAVM, OCAVS, OCAVI) protocol standards into modular skills and role-based agents for AI coding agents.",
+    longDescription: [
+      "A family of four structured knowledge bases published on skills.sh for AI coding agents working with the AXONS IoT protocol and the Open Cooperative Vehicle Architecture (OCVA) protocols. Each registry defines modular skills (SKILL.md) and role-based agent instructions (AGENT.md) rather than runtime application code, so agents can load only the protocol knowledge relevant to the task.",
+      "AXONS Agents & Skills covers TLS 1.3, mTLS, Ed25519, X.509 PKI, OAuth 2.0, JSON-RPC 2.0, WebSocket transport, resilience, audit logging, and compliance with 13 skills and 8 role-based agents.",
+      "The OCVA registries split vehicle standards by concern: OCAVM Agents & Skills for short-range vehicle-to-vehicle and vehicle-to-infrastructure awareness and coordination (8 skills, 7 agents); OCAVS Agents & Skills for vehicle-to-server registration, missions, supervision, telemetry, operations, and safety (10 skills, 7 agents); and OCAVI Agents & Skills for platform-to-platform onboarding, service routing, booking, fulfillment, and commerce settlement (9 skills, 7 agents).",
+      "All registries are protocol-first and version-pinned to their normative specifications, with shared foundation, data-type, message-semantics, security-privacy, and conformance guidance. They are installable with the Skills CLI via npx skills add Germangalia/<registry-name>, with registry manifests and lockfiles kept in sync on GitHub.",
+    ],
+    tags: [
+      "AI Agents",
+      "skills.sh",
+      "Agent Skills",
+      "Protocol Design",
+      "Markdown",
+      "npx",
+    ],
+    href: "https://skills.sh/Germangalia/axons-agents-skills",
+    linkLabel: "skills.sh",
+    links: [
+      {
+        label: "AXONS Agents & Skills",
+        href: "https://github.com/Germangalia/axons-agents-skills",
+      },
+      {
+        label: "OCAVM Agents & Skills",
+        href: "https://github.com/Germangalia/ocavm-agents-skills",
+      },
+      {
+        label: "OCAVI Agents & Skills",
+        href: "https://github.com/Germangalia/ocavi-agents-skills",
+      },
+      {
+        label: "OCAVS Agents & Skills",
+        href: "https://github.com/Germangalia/ocavs-agents-skills",
+      },
+    ],
+    image: "/project/skill/skill.png",
+    logo: "/logos/skills/skills.png",
+    highlights: [
+      {
+        label: "AXONS Registry",
+        detail:
+          "13 skills and 8 role-based agents covering TLS 1.3, mTLS, Ed25519, PKI, OAuth 2.0, JSON-RPC 2.0, WebSockets, resilience, and compliance.",
+      },
+      {
+        label: "OCAVM Registry",
+        detail:
+          "8 skills and 7 agents for short-range peer awareness, danger alerts, maneuver and platoon coordination, and infrastructure discovery.",
+      },
+      {
+        label: "OCAVS Registry",
+        detail:
+          "10 skills and 7 agents for vehicle registration, missions, supervision, telemetry, energy and charging, diagnostics, and safety.",
+      },
+      {
+        label: "OCAVI Registry",
+        detail:
+          "9 skills and 7 agents for participant onboarding, service catalogs, routing, booking, roaming, fulfillment, and commerce settlement.",
+      },
+      {
+        label: "CLI Installable",
+        detail:
+          "Published on skills.sh with npx skills add Germangalia/<registry>, list and single-skill install flags, and skills-lock.json manifests.",
+      },
+      {
+        label: "Version-Pinned Guidance",
+        detail:
+          "Skills reference versioned normative specifications and surface explicit gaps instead of inventing unspecified protocol behavior.",
+      },
+    ],
+    techStack: [
+      {
+        category: "Knowledge Base",
+        items: ["SKILL.md", "AGENT.md", "Markdown", "skills-lock.json"],
+      },
+      {
+        category: "Distribution",
+        items: ["skills.sh", "Skills CLI (npx)", "GitHub"],
+      },
+      {
+        category: "Protocol Domains",
+        items: [
+          "AXONS (IoT / TLS 1.3 / Ed25519)",
+          "OCAVM (V2V / V2I)",
+          "OCAVS (Vehicle-to-Server)",
+          "OCAVI (Platform Interoperability)",
+        ],
+      },
+    ],
+    roleSummary: "Sole author & maintainer",
+    role: "Authored and published all four skills.sh registries, defining the modular protocol skills and role-based agent instructions, maintaining the registry manifests and lockfiles, and publishing them for installation via the Skills CLI.",
   },
   {
     slug: "open-cav-alliance",
