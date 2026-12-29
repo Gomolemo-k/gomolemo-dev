@@ -282,7 +282,7 @@ export const projects: Project[] = [
         items: ["Orama (Vector Embeddings)", "Semantic Search", "n8n"],
       },
       {
-        category: "CMS",
+        category: "CMS", 
         items: ["NocoDB", "Fumadocs MDX"],
       },
       {
