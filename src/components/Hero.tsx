@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 const container = {
@@ -34,8 +35,15 @@ export default function Hero() {
           variants={item}
           className="mb-8 size-32 overflow-hidden rounded-full border-2 border-accent/30 p-1 sm:size-36"
         >
-          <div className="flex size-full items-center justify-center rounded-full bg-gradient-to-br from-accent to-accent-hover text-3xl font-bold text-white sm:text-4xl">
-            GK
+          <div className="relative size-full overflow-hidden rounded-full bg-card">
+            <Image
+              src="/professional-headshot.jpg"
+              alt="Gomolemo Kgatitsoe"
+              fill
+              priority
+              sizes="144px"
+              className="object-cover object-[center_18%]"
+            />
           </div>
         </motion.div>
 

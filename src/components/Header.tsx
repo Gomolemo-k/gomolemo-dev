@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
@@ -34,11 +35,22 @@ export default function Header() {
       <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
         <motion.a
           href="#"
-          className="text-lg font-semibold tracking-tight text-foreground"
+          className="flex items-center gap-2.5"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
-          GK<span className="text-accent">.</span>
+          <span className="relative size-9 overflow-hidden rounded-full border border-accent/40">
+            <Image
+              src="/professional-headshot.jpg"
+              alt="Gomolemo Kgatitsoe"
+              fill
+              sizes="36px"
+              className="object-cover object-[center_18%]"
+            />
+          </span>
+          <span className="text-base font-semibold tracking-tight text-foreground">
+            Gomolemo<span className="text-accent">.</span>
+          </span>
         </motion.a>
         <button
           onClick={() => setOpen(!open)}
