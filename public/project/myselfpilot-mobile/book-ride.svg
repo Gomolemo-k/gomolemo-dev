@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780" role="img" aria-label="MyselfPilot Mobile ride booking screen with demo data">
+  <rect width="360" height="780" fill="#0F172A"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="360" height="430" fill="#16233C"/>
+    <g stroke="#243554" stroke-width="2" fill="none">
+      <path d="M0 110H360M0 210H360M0 310H360M0 410H360"/>
+      <path d="M70 0V430M180 0V430M290 0V430"/>
+      <path d="M-20 60L380 340" stroke="#2B3E61"/>
+    </g>
+    <rect x="88" y="128" width="74" height="62" rx="8" fill="#1E3A32" opacity="0.8"/>
+    <rect x="206" y="232" width="66" height="58" rx="8" fill="#1E3A32" opacity="0.8"/>
+    <path d="M112 352C138 300 160 282 196 244C224 214 240 196 262 162" fill="none" stroke="#4F63E7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M112 352C138 300 160 282 196 244C224 214 240 196 262 162" fill="none" stroke="#93A4FF" stroke-width="2" stroke-dasharray="6 8" stroke-linecap="round"/>
+    <circle cx="112" cy="352" r="10" fill="#FFFFFF" stroke="#4F63E7" stroke-width="4"/>
+    <circle cx="262" cy="162" r="10" fill="#4F63E7" stroke="#FFFFFF" stroke-width="4"/>
+
+    <text x="24" y="34" fill="#F8FAFC" font-size="13" font-weight="600">9:41</text>
+    <rect x="294" y="22" width="24" height="12" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="297" y="25" width="16" height="6" rx="1" fill="#94A3B8"/>
+
+    <rect x="20" y="54" width="320" height="48" rx="14" fill="#0F172A" stroke="#334155"/>
+    <circle cx="44" cy="78" r="6" fill="#4F63E7"/>
+    <text x="60" y="83" fill="#F8FAFC" font-size="13" font-weight="600">Sandton Station</text>
+    <text x="310" y="83" text-anchor="end" fill="#94A3B8" font-size="11">→ Rosebank</text>
+
+    <rect x="0" y="400" width="360" height="380" rx="24" fill="#0F172A"/>
+    <rect x="156" y="414" width="48" height="4" rx="2" fill="#475569"/>
+    <text x="24" y="452" fill="#F8FAFC" font-size="18" font-weight="700">Choose your ride</text>
+    <text x="336" y="452" text-anchor="end" fill="#94A3B8" font-size="11">Demo</text>
+
+    <rect x="20" y="470" width="320" height="74" rx="14" fill="#1E293B" stroke="#4F63E7" stroke-width="2"/>
+    <rect x="34" y="484" width="46" height="46" rx="10" fill="#4F63E7"/>
+    <path d="M42 512h30l-4-12H46z" fill="#FFFFFF"/>
+    <circle cx="48" cy="516" r="4" fill="#FFFFFF"/>
+    <circle cx="66" cy="516" r="4" fill="#FFFFFF"/>
+    <text x="92" y="502" fill="#F8FAFC" font-size="14" font-weight="600">Standard</text>
+    <text x="92" y="522" fill="#94A3B8" font-size="11">4 seats · 4 min away</text>
+    <text x="322" y="512" text-anchor="end" fill="#F8FAFC" font-size="15" font-weight="700">R 84</text>
+
+    <rect x="20" y="554" width="320" height="74" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="34" y="568" width="46" height="46" rx="10" fill="#334155"/>
+    <path d="M42 596h30l-4-12H46z" fill="#CBD5E1"/>
+    <circle cx="48" cy="600" r="4" fill="#CBD5E1"/>
+    <circle cx="66" cy="600" r="4" fill="#CBD5E1"/>
+    <text x="92" y="586" fill="#F8FAFC" font-size="14" font-weight="600">XL</text>
+    <text x="92" y="606" fill="#94A3B8" font-size="11">6 seats · 7 min away</text>
+    <text x="322" y="596" text-anchor="end" fill="#F8FAFC" font-size="15" font-weight="700">R 126</text>
+
+    <rect x="20" y="644" width="320" height="48" rx="12" fill="#4F63E7"/>
+    <text x="180" y="674" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="600">Request Standard</text>
+
+    <line x1="0" y1="712" x2="360" y2="712" stroke="#1E293B"/>
+    <g fill="#64748B" font-size="10" text-anchor="middle">
+      <text x="60" y="744" fill="#4F63E7" font-weight="600">Home</text>
+      <text x="180" y="744">Trips</text>
+      <text x="300" y="744">Account</text>
+    </g>
+    <circle cx="60" cy="728" r="5" fill="#4F63E7"/>
+    <circle cx="180" cy="728" r="5" fill="#64748B"/>
+    <circle cx="300" cy="728" r="5" fill="#64748B"/>
+  </g>
+</svg>

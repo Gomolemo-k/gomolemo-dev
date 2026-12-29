@@ -122,7 +122,7 @@ export default async function ProjectPage({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-hover"
               >
-                Live
+                {project.linkLabel ?? "Live"}
                 <svg
                   className="size-3.5"
                   fill="none"
@@ -137,6 +137,29 @@ export default async function ProjectPage({
                   />
                 </svg>
               </a>
+              {project.secondaryLink && (
+                <a
+                  href={project.secondaryLink.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-accent/50 hover:text-accent"
+                >
+                  {project.secondaryLink.label}
+                  <svg
+                    className="size-3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                    />
+                  </svg>
+                </a>
+              )}
               <span className="text-sm text-muted">{domain}</span>
             </div>
           </div>
@@ -156,6 +179,35 @@ export default async function ProjectPage({
               <source src={project.video} type="video/mp4" />
               Your browser does not support the video tag.
             </video>
+          </section>
+        )}
+
+        {project.screenshots && (
+          <section className="mb-16">
+            <div className="mb-6 flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="text-2xl font-semibold tracking-tight">
+                Screenshots
+              </h2>
+              <span className="text-xs uppercase tracking-wide text-muted">
+                Demo data only
+              </span>
+            </div>
+            <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {project.screenshots.map((src, i) => (
+                <div
+                  key={src}
+                  className="relative aspect-[360/780] overflow-hidden rounded-[28px] border border-border bg-card p-1 shadow-lg"
+                >
+                  <Image
+                    src={src}
+                    alt={`${project.title} screen ${i + 1}`}
+                    fill
+                    sizes="(min-width: 640px) 200px, 45vw"
+                    className="rounded-[24px] object-cover"
+                  />
+                </div>
+              ))}
+            </div>
           </section>
         )}
 

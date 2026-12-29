@@ -9,13 +9,17 @@ import {
   SiFramer,
   SiMdx,
   SiNodedotjs,
+  SiExpo,
+  SiExpress,
   SiStripe,
   SiResend,
   SiPostgresql,
+  SiPrisma,
   SiDrizzle,
   SiNeon,
   SiCloudflare,
   SiCloudflareworkers,
+  SiGooglemaps,
   SiGooglegemini,
   SiDeepseek,
   SiReplicate,
@@ -24,8 +28,6 @@ import {
   SiVercel,
   SiGithubactions,
   SiBiome,
-  SiPnpm,
-  SiNpm,
   SiN8N,
 } from "react-icons/si";
 
@@ -94,6 +96,11 @@ const generic = {
       "M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
     ),
   code: (s: number) => genericIcon(s, ["M16 18l6-6-6-6", "M8 6l-6 6 6 6"]),
+  mobile: (s: number) =>
+    genericIcon(
+      s,
+      "M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2zm3 18h4"
+    ),
   table: (s: number) =>
     genericIcon(
       s,
@@ -126,7 +133,10 @@ export function brandIcon(name: string, size = 14) {
   );
 
   if (n.includes("next")) return colored(SiNextdotjs, "#000000");
+  if (n.includes("react native")) return neutral(generic.mobile(size));
   if (n.includes("react")) return colored(SiReact, "#61DAFB");
+  if (n.includes("expo")) return colored(SiExpo, "#1E1E1E");
+  if (n.includes("google maps")) return colored(SiGooglemaps, "#4285F4");
   if (n.includes("typescript")) return colored(SiTypescript, "#3178C6");
   if (n.includes("tailwind")) return colored(SiTailwindcss, "#06B6D4");
   if (n.includes("radix")) return colored(SiRadixui, "#161618");
@@ -136,9 +146,11 @@ export function brandIcon(name: string, size = 14) {
   if (n.includes("mdx") || n.includes("fumadocs"))
     return colored(SiMdx, "#1B1F24");
   if (n.includes("node")) return colored(SiNodedotjs, "#5FA04E");
+  if (n.includes("express")) return colored(SiExpress, "#000000");
   if (n.includes("stripe")) return colored(SiStripe, "#635BFF");
   if (n.includes("resend")) return colored(SiResend, "#000000");
   if (n.includes("postgres")) return colored(SiPostgresql, "#4169E1");
+  if (n.includes("prisma")) return colored(SiPrisma, "#5A67D8");
   if (n.includes("drizzle")) return colored(SiDrizzle, "#C5F74F");
   if (n.includes("neon")) return colored(SiNeon, "#00E599");
   if (n.includes("gemini")) return colored(SiGooglegemini, "#8E75B2");
@@ -152,8 +164,6 @@ export function brandIcon(name: string, size = 14) {
   if (n.includes("cloudflare")) return colored(SiCloudflare, "#F38020");
   if (n.includes("github actions")) return colored(SiGithubactions, "#2088FF");
   if (n.includes("biome")) return colored(SiBiome, "#60A5FA");
-  if (n.includes("pnpm")) return colored(SiPnpm, "#F69220");
-  if (n.includes("npm")) return colored(SiNpm, "#CB3837");
   if (n.includes("n8n")) return colored(SiN8N, "#EA4B71");
   if (n.includes("oauth") || n.includes("auth")) return neutral(generic.lock(size));
   if (n.includes("semantic") || n.includes("orama"))

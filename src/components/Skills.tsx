@@ -13,14 +13,18 @@ import {
   SiFramer,
   SiMdx,
   SiNodedotjs,
+  SiExpo,
+  SiExpress,
   SiStripe,
   SiResend,
   SiN8N,
   SiPostgresql,
+  SiPrisma,
   SiDrizzle,
   SiNeon,
   SiCloudflare,
   SiReactquery,
+  SiGooglemaps,
   SiGooglegemini,
   SiDeepseek,
   SiReplicate,
@@ -33,15 +37,7 @@ import {
   SiGithub,
   SiBiome,
   SiKnip,
-  SiPnpm,
-  SiNpm,
-  SiHtml5,
-  SiCss,
-  SiGooglesearchconsole,
-  SiGoogleanalytics,
-  SiPostman,
   SiVitest,
-  SiYaml,
 } from "react-icons/si";
 
 function genericIcon(paths: string | string[]) {
@@ -106,6 +102,16 @@ const generic = {
       )}
     </span>
   ),
+  mobile: (
+    <span className="text-accent">
+      {genericIcon("M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2zm3 18h4")}
+    </span>
+  ),
+  code: (
+    <span className="text-accent">
+      {genericIcon(["M16 18l6-6-6-6", "M8 6l-6 6 6 6"])}
+    </span>
+  ),
   sparkles: (
     <span className="text-accent">
       {genericIcon(
@@ -156,21 +162,6 @@ const generic = {
       ])}
     </span>
   ),
-  code: (
-    <span className="text-accent">
-      {genericIcon(["M16 18l6-6-6-6", "M8 6l-6 6 6 6"])}
-    </span>
-  ),
-  rocket: (
-    <span className="text-accent">
-      {genericIcon([
-        "M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z",
-        "M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z",
-        "M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0",
-        "M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5",
-      ])}
-    </span>
-  ),
 };
 
 interface TechItem {
@@ -196,14 +187,27 @@ const techCategories: TechCategory[] = [
       { name: "Next.js", icon: <SiNextdotjs size={16} color="#000000" /> },
       { name: "React", icon: <SiReact size={16} color="#61DAFB" /> },
       { name: "TypeScript", icon: <SiTypescript size={16} color="#3178C6" /> },
-      { name: "HTML", icon: <SiHtml5 size={16} color="#E34F26" /> },
-      { name: "CSS", icon: <SiCss size={16} color="#1572B6" /> },
       { name: "Tailwind CSS", icon: <SiTailwindcss size={16} color="#06B6D4" /> },
       { name: "Radix UI", icon: <SiRadixui size={16} color="#161618" /> },
       { name: "shadcn/ui", icon: <SiShadcnui size={16} color="#000000" /> },
       { name: "Framer Motion", icon: <SiFramer size={16} color="#0055FF" /> },
       { name: "Fumadocs / MDX", icon: <SiMdx size={16} color="#1B1F24" /> },
       { name: "Recharts", icon: generic.chart },
+    ],
+  },
+  {
+    label: "Mobile",
+    icon: (
+      <svg className="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="2" strokeWidth={1.5} />
+        <path strokeLinecap="round" strokeWidth={1.5} d="M10 18h4" />
+      </svg>
+    ),
+    items: [
+      { name: "React Native", icon: generic.mobile },
+      { name: "Expo", icon: <SiExpo size={16} color="#1E1E1E" /> },
+      { name: "Expo Router", icon: generic.code },
+      { name: "Google Maps", icon: <SiGooglemaps size={16} color="#4285F4" /> },
     ],
   },
   {
@@ -215,6 +219,7 @@ const techCategories: TechCategory[] = [
     ),
     items: [
       { name: "Node.js", icon: <SiNodedotjs size={16} color="#5FA04E" /> },
+      { name: "Express.js", icon: <SiExpress size={16} color="#000000" /> },
       { name: "REST API", icon: generic.link },
       { name: "Better Auth / OAuth", icon: generic.lock },
       { name: "Stripe", icon: <SiStripe size={16} color="#635BFF" /> },
@@ -222,16 +227,6 @@ const techCategories: TechCategory[] = [
       { name: "React Email", icon: generic.mail },
       { name: "NocoDB", icon: generic.grid },
       { name: "Vercel AI SDK", icon: <SiVercel size={16} color="#000000" /> },
-    ],
-  },
-  {
-    label: "Workflow & Automation",
-    icon: (
-      <svg className="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-      </svg>
-    ),
-    items: [
       { name: "n8n", icon: <SiN8N size={16} color="#EA4B71" /> },
     ],
   },
@@ -244,6 +239,7 @@ const techCategories: TechCategory[] = [
     ),
     items: [
       { name: "PostgreSQL", icon: <SiPostgresql size={16} color="#4169E1" /> },
+      { name: "Prisma", icon: <SiPrisma size={16} color="#5A67D8" /> },
       { name: "Drizzle ORM", icon: <SiDrizzle size={16} color="#C5F74F" /> },
       { name: "Neon", icon: <SiNeon size={16} color="#00E599" /> },
       { name: "Cloudflare R2", icon: <SiCloudflare size={16} color="#F38020" /> },
@@ -292,8 +288,6 @@ const techCategories: TechCategory[] = [
       { name: "Vercel", icon: <SiVercel size={16} color="#000000" /> },
       { name: "Cloudflare Workers", icon: <SiCloudflareworkers size={16} color="#F38020" /> },
       { name: "GitHub Actions / CI/CD", icon: <SiGithubactions size={16} color="#2088FF" /> },
-      { name: "pnpm", icon: <SiPnpm size={16} color="#F69220" /> },
-      { name: "npm", icon: <SiNpm size={16} color="#CB3837" /> },
     ],
   },
   {
@@ -311,24 +305,8 @@ const techCategories: TechCategory[] = [
       { name: "Knip", icon: <SiKnip size={16} color="#F0B429" /> },
       { name: "Firecrawl", icon: generic.globe },
       { name: "next-intl (i18n)", icon: generic.globe },
-      { name: "Postman", icon: <SiPostman size={16} color="#FF6C37" /> },
       { name: "Playwright", icon: generic.browser },
       { name: "Vitest", icon: <SiVitest size={16} color="#FCC72B" /> },
-      { name: "Google Search Console", icon: <SiGooglesearchconsole size={16} color="#458CF5" /> },
-      { name: "Google Analytics", icon: <SiGoogleanalytics size={16} color="#E37400" /> },
-      { name: "YAML", icon: <SiYaml size={16} color="#CB171E" /> },
-    ],
-  },
-  {
-    label: "IDEs & Design",
-    icon: (
-      <svg className="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm4 2v8m8-8v8" />
-      </svg>
-    ),
-    items: [
-      { name: "VS Code", icon: generic.code },
-      { name: "Antigravity", icon: generic.rocket },
     ],
   },
 ];

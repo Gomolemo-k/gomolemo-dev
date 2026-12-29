@@ -137,7 +137,7 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-accent-hover"
                     >
-                      Live
+                      {project.linkLabel ?? "Live"}
                       <svg
                         className="size-3.5"
                         fill="none"
@@ -153,6 +153,9 @@ export default function Projects() {
                       </svg>
                     </a>
                   </div>
+                  <p className="mt-3 text-center text-xs font-medium uppercase tracking-wide text-accent">
+                    {project.roleSummary}
+                  </p>
                   <p className="flex flex-1 items-center overflow-hidden py-2 text-center text-sm leading-relaxed text-muted md:px-2">
                     {project.description}
                   </p>

@@ -52,7 +52,7 @@ export default function Hero() {
           variants={item}
           className="mb-4 font-mono text-xs text-accent sm:text-sm"
         >
-          &lt;Full Stack Web Developer /&gt;
+          &lt;Full Stack Software Engineer /&gt;
         </motion.p>
         <motion.h1
           variants={item}
@@ -66,9 +66,9 @@ export default function Hero() {
           variants={item}
           className="mx-auto max-w-lg text-center text-lg leading-relaxed text-muted"
         >
-          Developer with 3+ years of experience shipping
-          production grade SaaS platforms, from multi tenant billing systems to
-          AI powered features. Comfortable across the entire stack.
+          Full stack software engineer with 4+ years of experience building
+          production SaaS platforms, from multi-tenant billing to AI-powered
+          features.
         </motion.p>
         <motion.div
           variants={item}
